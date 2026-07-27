@@ -19,6 +19,7 @@ export function isDuplicate(phone: string, email: string): boolean {
 }
 
 export function recordLead(phone: string, email: string): void {
+  prune()
   const now = Date.now()
   recentLeads.set(`phone:${phone.replace(/\D/g, '')}`, now)
   recentLeads.set(`email:${email.toLowerCase()}`, now)

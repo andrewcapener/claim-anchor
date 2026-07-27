@@ -1,6 +1,9 @@
 import { ImageResponse } from 'next/og'
 
 export const runtime = 'edge'
+// Cache the generated PNG for a day so Satori doesn't re-render on every
+// social/crawler hit.
+export const revalidate = 86400
 export const alt = 'Claim Anchor — Free Accident Case Review'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'

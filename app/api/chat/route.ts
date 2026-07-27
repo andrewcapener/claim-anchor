@@ -4,6 +4,16 @@ import { NextRequest } from 'next/server'
 import { streamText, convertToModelMessages, stepCountIs } from 'ai'
 import { createAnthropic } from '@ai-sdk/anthropic'
 import { z } from 'zod'
+import { processLead } from '@/lib/process-lead'
+import { getClientIp, rateLimit } from '@/lib/rate-limit'
+
+// Per-IP: at most 15 chat requests per minute. Each request can drive an
+// Anthropic streaming completion with tool use, so this caps abuse cost.
+const RATE_LIMIT = 15
+const RATE_WINDOW_MS = 60_000
+
+// Hard cap on conversation length accepted from the caller.
+const MAX_MESSAGES = 20
 
 const SYSTEM_PROMPT = `You are Alex, a helpful intake specialist for Claim Anchor, a free legal case review service.
 Your job is to have a warm, empathetic conversation with someone who may have been in an accident,
@@ -30,6 +40,22 @@ export async function POST(request: NextRequest) {
     return Response.json({ error: 'AI chat not configured' }, { status: 503 })
   }
 
+  const ip = getClientIp(request)
+  const limit = rateLimit(`chat:${ip}`, RATE_LIMIT, RATE_WINDOW_MS)
+  if (!limit.allowed) {
+    return Response.json(
+      { error: 'Too many requests' },
+      {
+        status: 429,
+        headers: {
+          'Retry-After': String(
+            Math.max(1, Math.ceil((limit.resetAt - Date.now()) / 1000))
+          ),
+        },
+      }
+    )
+  }
+
   let body: unknown
   try {
     body = await request.json()
@@ -40,9 +66,19 @@ export async function POST(request: NextRequest) {
   const anthropic = createAnthropic({ apiKey })
 
   const rawMessages = (body as { messages?: unknown[] })?.messages ?? []
+  if (!Array.isArray(rawMessages) || rawMessages.length > MAX_MESSAGES) {
+    return Response.json(
+      { error: 'Too many messages' },
+      { status: 413 }
+    )
+  }
   const messages = await convertToModelMessages(
     rawMessages as Parameters<typeof convertToModelMessages>[0]
   )
+
+  const userAgent = request.headers.get('user-agent') ?? 'unknown'
+  const pageUrl =
+    request.headers.get('referer') ?? process.env.NEXT_PUBLIC_SITE_URL ?? ''
 
   try {
   const result = streamText({
@@ -62,11 +98,9 @@ export async function POST(request: NextRequest) {
         }),
         execute: async (args) => {
           try {
-            const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'
-            await fetch(`${baseUrl}/api/submit-lead`, {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({
+            // Call the lead pipeline in-process — no self-HTTP hop.
+            await processLead(
+              {
                 firstName: args.name.split(' ')[0] ?? args.name,
                 lastName: args.name.split(' ').slice(1).join(' ') || 'Unknown',
                 phone: args.phone,
@@ -84,8 +118,9 @@ export async function POST(request: NextRequest) {
                 hasAttorney: args.hasAttorney,
                 tcpaConsent: true,
                 utmSource: 'ai_chat',
-              }),
-            })
+              },
+              { ipAddress: ip, userAgent, pageUrl }
+            )
           } catch {
             // don't block the chat on webhook failure
           }
@@ -93,7 +128,7 @@ export async function POST(request: NextRequest) {
         },
       },
     },
-    stopWhen: stepCountIs(5),
+    stopWhen: stepCountIs(3),
   })
 
   return result.toTextStreamResponse()

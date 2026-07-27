@@ -21,29 +21,24 @@ export function AIChatWidget() {
   const [inputValue, setInputValue] = useState('')
   const isLoading = status === 'streaming' || status === 'submitted'
 
-  // Auto-open triggers
+  // Auto-open on a real engagement signal (scroll depth past 50% of the page)
+  // rather than a blind timer or exit-intent — so passive bounces don't get
+  // turned into live LLM sessions.
   useEffect(() => {
     if (hasAutoOpened) return
 
-    const exitHandler = (e: MouseEvent) => {
-      if (e.clientY < 50 && !hasAutoOpened) {
+    const onScroll = () => {
+      const scrolled = window.scrollY + window.innerHeight
+      const docHeight = document.documentElement.scrollHeight
+      if (docHeight <= 0) return
+      if (scrolled / docHeight >= 0.5) {
         setHasAutoOpened(true)
         setIsOpen(true)
       }
     }
 
-    const timer = setTimeout(() => {
-      if (!hasAutoOpened) {
-        setHasAutoOpened(true)
-        setIsOpen(true)
-      }
-    }, 45000)
-
-    document.addEventListener('mouseleave', exitHandler)
-    return () => {
-      clearTimeout(timer)
-      document.removeEventListener('mouseleave', exitHandler)
-    }
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
   }, [hasAutoOpened])
 
   // Scroll to bottom on new messages

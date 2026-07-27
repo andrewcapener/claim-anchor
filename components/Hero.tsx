@@ -40,7 +40,11 @@ function useCountUp(target: number, duration = 2000) {
   return { count, ref }
 }
 
-export function Hero() {
+interface HeroProps {
+  detectedState?: string | null
+}
+
+export function Hero({ detectedState }: HeroProps) {
   const { count, ref } = useCountUp(TARGET_COUNT)
 
   return (
@@ -117,7 +121,7 @@ export function Hero() {
 
         {/* RIGHT — form */}
         <div className="mt-8 lg:mt-10">
-          <LeadForm />
+          <LeadForm detectedState={detectedState} />
           {/* Mobile phone CTA */}
           <div className="mt-4 text-center sm:hidden">
             <a href={`tel:${PHONE.replace(/[^0-9+]/g, '')}`} className="text-sm font-semibold text-[#1B3A6B]">

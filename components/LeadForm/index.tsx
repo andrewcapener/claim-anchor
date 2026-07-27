@@ -45,12 +45,16 @@ function readTrustedForm(): string {
   return el?.value ?? ''
 }
 
-export function LeadForm() {
+interface LeadFormProps {
+  // Geo-detected state, resolved server-side from the Vercel geo header.
+  detectedState?: string | null
+}
+
+export function LeadForm({ detectedState = null }: LeadFormProps) {
   const [step, setStep] = useState(1)
   const [formData, setFormData] = useState<PartialLead>({})
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [utm, setUtm] = useState<{ utmSource?: string; utmMedium?: string; utmCampaign?: string }>({})
-  const [detectedState, setDetectedState] = useState<string | null>(null)
 
   // Restore session progress
   useEffect(() => {
@@ -65,10 +69,6 @@ export function LeadForm() {
       }
     } catch {}
     setUtm(readUtm())
-    fetch('/api/detect-state')
-      .then((r) => r.json())
-      .then((d) => { if (d.state) setDetectedState(d.state) })
-      .catch(() => {})
   }, [])
 
   const saveProgress = useCallback((s: number, data: PartialLead) => {
