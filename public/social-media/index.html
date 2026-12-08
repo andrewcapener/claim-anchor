@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Social Media Addiction Claims | Claim Anchor</title>
+
+<meta name="description" content="Did social media harm your child's mental health? Families are filing claims against Meta, TikTok, Snapchat and YouTube. Check eligibility in about 2 minutes. Free, no obligation.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0b1f33; --navy-2:#12304d; --ink:#1c2733; --muted:#5b6b7b;
+    --line:#e3e8ee; --bg:#f6f8fa; --white:#fff;
+    --accent:#b8935a; --accent-dark:#9a7843; --teal:#8a6a3b; --red:#0b1f33;
+    --radius:14px; --shadow:0 10px 30px rgba(11,31,51,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:'Libre Baskerville',Georgia,serif;font-weight:700;letter-spacing:-.01em;line-height:1.18;margin:0 0 .5em;color:var(--navy)}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  /* urgency bar */
+  .urgency{background:#071523;color:#d8c39c;font-size:13px;letter-spacing:.02em;text-align:center;padding:9px 16px;font-weight:500}
+  .urgency a{font-weight:700;text-decoration:underline}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;color:var(--navy);text-decoration:none}
+  .logo img,.logo svg{width:30px;height:30px}
+  .head-right{display:flex;align-items:center;gap:16px}
+  .head-tag{font-size:13px;color:var(--muted)}
+  .call{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;text-decoration:none;padding:10px 16px;border-radius:4px;font-weight:600;font-size:14px}
+  .call svg{width:16px;height:16px}
+
+  /* hero */
+  .hero{background:linear-gradient(100deg,rgba(7,21,35,.97) 0%,rgba(11,31,51,.92) 55%,rgba(18,48,77,.88) 100%),repeating-linear-gradient(90deg,transparent 0 120px,rgba(184,147,90,.05) 120px 121px);color:#fff;padding:56px 0 72px}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;color:#d8c39c;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin-bottom:20px}
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--accent)}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(242,169,59,.7);animation:pulse 1.8s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,169,59,.6)}70%{box-shadow:0 0 0 10px rgba(242,169,59,0)}100%{box-shadow:0 0 0 0 rgba(242,169,59,0)}}
+  .hero h1{color:#fff;font-size:clamp(34px,4.6vw,54px)}
+  .hero h1 em{font-style:italic;color:#d8c39c}
+  .hero .sub{font-size:18px;color:#c9d6e3;max-width:540px;margin:0 0 22px}
+  .checks{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}
+  .checks li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+  .checks svg{flex:0 0 20px;width:20px;height:20px;margin-top:2px;color:var(--accent)}
+  .platforms{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .platforms span{font-size:13px;font-weight:600;color:#dbe5ef;border:1px solid rgba(184,147,90,.4);padding:6px 12px;border-radius:3px}
+  .plat-label{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#8fa6bd;margin:0 0 8px}
+
+  /* form card */
+  .card{background:#fff;color:var(--ink);border-radius:6px;border-top:4px solid var(--accent);box-shadow:0 30px 60px rgba(0,0,0,.3);padding:30px;position:relative}
+  .card-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);margin-bottom:8px}
+  .card-top b{color:var(--teal)}
+  .bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:22px}
+  .bar i{display:block;height:100%;width:20%;background:var(--accent);border-radius:99px;transition:width .35s ease}
+  .step{display:none;animation:fade .3s ease}
+  .step.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .step h3{font-size:23px;margin-bottom:6px}
+  .step .hint{color:var(--muted);font-size:14px;margin:0 0 18px}
+  .opts{display:grid;gap:10px}
+  .opts.two{grid-template-columns:1fr 1fr}
+  .opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:4px;padding:14px 16px;font:inherit;font-weight:600;color:var(--navy);cursor:pointer;transition:border-color .15s,background .15s,transform .1s}
+  .opt:hover{border-color:var(--accent);background:#faf6ef}
+  .opt:active{transform:scale(.99)}
+  .opt.sel{border-color:var(--accent);background:#f5efe4}
+  .opt .box{flex:0 0 20px;height:20px;border:1.5px solid #b8c4d0;border-radius:6px;display:grid;place-items:center}
+  .opt.sel .box{background:var(--teal);border-color:var(--teal)}
+  .opt.sel .box::after{content:"";width:9px;height:5px;border:2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+  .field{display:grid;gap:6px;margin-bottom:12px}
+  .field label{font-size:13px;font-weight:600;color:var(--navy)}
+  .field input,.field select{font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(184,147,90,.18)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;width:100%;border:0;cursor:pointer;background:var(--accent);color:#fff;font:inherit;font-weight:600;letter-spacing:.02em;font-size:16px;padding:16px 20px;border-radius:4px;box-shadow:none;transition:transform .1s,box-shadow .1s;text-decoration:none}
+  .btn:hover{background:var(--accent-dark)}
+  .nav-row{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+  .back{background:none;border:0;color:var(--muted);font:inherit;font-size:14px;cursor:pointer;padding:0}
+  .back:hover{color:var(--navy)}
+  .consent{font-size:11.5px;color:var(--muted);line-height:1.45;margin:12px 0 0}
+  .secure{display:flex;justify-content:center;gap:6px;align-items:center;font-size:12.5px;color:var(--muted);margin-top:14px}
+  .secure svg{width:14px;height:14px}
+  .card-call{text-align:center;font-size:14px;color:var(--muted);margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+  .card-call a{color:var(--navy);font-weight:700}
+  .done{text-align:center;padding:10px 0}
+  .done .tick{width:64px;height:64px;border-radius:50%;background:#f5efe4;color:var(--teal);display:grid;place-items:center;margin:0 auto 14px}
+  .done .tick svg{width:32px;height:32px}
+  .demo-flag{position:absolute;top:-14px;right:18px;background:#c0392b;color:#fff;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+
+  /* trust strip */
+  .trust{background:var(--bg);border-bottom:1px solid var(--line)}
+  .trust .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding:20px}
+  .trust div{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px;color:var(--navy)}
+  .trust svg{width:22px;height:22px;color:var(--teal)}
+
+  section{padding:80px 0}
+  .kicker{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin:0 0 10px}
+  .center{text-align:center;max-width:720px;margin:0 auto 44px}
+  .center h2{font-size:clamp(28px,3.4vw,40px)}
+  .center p{color:var(--muted);font-size:17px;margin:0}
+
+  /* the case */
+  .case .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .case h2{font-size:clamp(28px,3.4vw,40px)}
+  .case p{color:var(--muted);font-size:17px}
+  .facts{display:grid;gap:14px}
+  .fact{display:flex;gap:16px;padding:20px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+  .fact .n{flex:0 0 auto;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:var(--teal);min-width:72px}
+  .fact b{display:block;color:var(--navy)}
+  .fact span{color:var(--muted);font-size:15px}
+
+  /* harms grid */
+  .harms{background:var(--bg)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .tile{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .tile .ic{width:44px;height:44px;border-radius:50%;background:#f5efe4;color:var(--teal);display:grid;place-items:center;margin-bottom:14px}
+  .tile .ic svg{width:22px;height:22px}
+  .tile h3{font-family:Inter,sans-serif;font-size:17px;font-weight:700;margin-bottom:6px}
+  .tile p{color:var(--muted);font-size:15px;margin:0}
+  .qual{margin:40px auto 0;max-width:860px;background:var(--navy);color:#fff;border-radius:6px;border-left:4px solid var(--accent);padding:30px 34px;display:grid;grid-template-columns:1.3fr 1fr;gap:26px;align-items:center}
+  .qual h3{color:#fff;font-size:24px}
+  .qual ul{margin:0;padding-left:18px;color:#c9d6e3}
+  .qual li{margin:4px 0}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+  .stepc{position:relative;padding:28px 24px 24px;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+  .stepc::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;left:24px;width:38px;height:38px;border-radius:50%;background:var(--navy);color:#d8c39c;border:1px solid var(--accent);font-weight:700;display:grid;place-items:center;font-family:'Libre Baskerville',serif;font-size:18px}
+  .stepc h3{font-family:Inter,sans-serif;font-size:18px;font-weight:700;margin-top:8px}
+  .stepc p{color:var(--muted);margin:0;font-size:15px}
+  .cta-mid{text-align:center;margin-top:44px}
+  .cta-mid .btn{width:auto;padding:16px 34px}
+  .cta-mid small{display:block;color:var(--muted);margin-top:12px}
+
+  /* faq */
+  .faq{background:var(--bg)}
+  .faq-list{max-width:780px;margin:0 auto}
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:0 20px}
+  summary{list-style:none;cursor:pointer;padding:18px 0;font-weight:600;color:var(--navy);display:flex;justify-content:space-between;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:22px;line-height:1;color:var(--teal);transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin:0 0 18px;color:var(--muted)}
+
+  /* final cta */
+  .final{background:linear-gradient(180deg,var(--navy-2),var(--navy));color:#fff;text-align:center}
+  .final h2{color:#fff;font-size:clamp(28px,3.6vw,42px)}
+  .final p{color:#c9d6e3;font-size:17px;max-width:600px;margin:0 auto 26px}
+  .final .btn{width:auto;padding:17px 36px}
+
+  footer{background:#071523;color:#8fa6bd;font-size:12.5px;padding:36px 0 90px}
+  footer .links{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:16px}
+  footer .links a{color:#c9d6e3;text-decoration:none}
+  footer p{margin:0 0 10px;line-height:1.6}
+
+  /* mobile sticky cta */
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 14px;display:none;gap:10px;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+  .sticky .btn{font-size:15px;padding:13px}
+  .sticky .call{flex:0 0 auto;padding:13px 16px}
+
+  @media (max-width:900px){
+    .hero .wrap,.case .wrap,.qual{grid-template-columns:1fr}
+    .grid,.steps{grid-template-columns:1fr 1fr}
+    .head-tag{display:none}
+    .hero{padding:32px 0 48px}
+    section{padding:60px 0}
+  }
+  @media (max-width:600px){
+    .grid,.steps,.row2,.opts.two{grid-template-columns:1fr}
+    .steps{gap:30px}
+    .call .txt{display:none}
+    .card{padding:22px 18px}
+    .sticky{display:flex}
+    .trust .wrap{justify-content:flex-start}
+    .trust div{flex:0 0 calc(50% - 8px)}
+  }
+
+  /* hero card question */
+  .card-q{font-size:23px;margin-bottom:6px}
+  .card .hint{color:var(--muted);font-size:14px;margin:0 0 18px}
+  .key{flex:0 0 24px;height:24px;border:1px solid #cdb68d;border-radius:3px;display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--accent-dark);background:#fff}
+  .opt.sel .key,.tf-opt.sel .key{background:var(--accent);border-color:var(--accent);color:#fff}
+
+  /* full-screen intake, one question per screen */
+  .tf{position:fixed;inset:0;z-index:100;background:#fbf9f5;display:none;flex-direction:column}
+  .tf.on{display:flex}
+  .tf-top{display:flex;align-items:center;gap:14px;padding:14px max(4vw,16px);border-bottom:1px solid var(--line);background:#fff}
+  .tf-top .logo{font-size:17px;margin-right:auto}
+  .tf-demo{font-size:12px;font-weight:600;color:#c0392b}
+  .tf-x{border:0;background:none;font-size:30px;line-height:1;color:var(--muted);cursor:pointer;width:44px;height:44px}
+  .tf-bar{height:4px;background:#ece5d8}
+  .tf-bar i{display:block;height:100%;width:4%;background:var(--accent);transition:width .4s ease}
+  .tf-body{flex:1;overflow-y:auto;display:flex;align-items:flex-start;justify-content:center;padding:clamp(28px,8vh,90px) max(5vw,18px) 40px}
+  .tf-q{width:100%;max-width:640px}
+  .tf-q.in{animation:rise .35s ease}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.tf-q.in,.step,.dot{animation:none}}
+  .tf-n{font-size:13px;font-weight:600;color:var(--accent-dark);margin:0 0 8px}
+  .tf-q h2{font-size:clamp(22px,3vw,30px);margin-bottom:10px;text-wrap:balance}
+  .tf-d{color:var(--muted);font-size:16px;margin:0 0 22px}
+  .tf-d.small{font-size:13px;margin-top:14px}
+  .tf-opts{display:grid;gap:10px;max-width:460px}
+  .tf-opts.row{grid-template-columns:1fr 1fr;max-width:300px}
+  .tf-opt{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid #e2d7c3;background:#fff;border-radius:4px;padding:13px 14px;min-height:50px;font:inherit;font-weight:600;color:var(--navy);cursor:pointer;transition:border-color .15s,background .15s}
+  .tf-opt:hover{border-color:var(--accent);background:#faf6ef}
+  .tf-opt.sel{border-color:var(--accent);background:#f5efe4}
+  .tf-in{width:100%;font:inherit;font-size:18px;padding:12px 2px;border:0;border-bottom:2px solid #d9ccb4;background:transparent;color:var(--navy);border-radius:0}
+  select.tf-in{padding-right:24px}
+  textarea.tf-in{border:2px solid #d9ccb4;border-radius:4px;padding:12px;font-size:16px;resize:vertical}
+  .tf-in:focus{outline:none;border-color:var(--accent)}
+  .tf-in.bad{border-color:#c0392b}
+  .tf-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+  .tf-f{display:grid;gap:4px}
+  .tf-f.wide{grid-column:1/-1}
+  .tf-f span{font-size:13px;font-weight:600;color:var(--navy)}
+  .tf-f b{color:#c0392b}
+  .hrs{display:flex;align-items:baseline;gap:8px}
+  .hrs em{font-style:normal;color:var(--muted);font-size:14px;white-space:nowrap}
+  .tf-ok{display:flex;align-items:center;gap:14px;margin-top:26px}
+  .tf-ok .btn{width:auto;padding:13px 24px}
+  .tf-ok small{color:var(--muted);font-size:13px}
+  .tf-err{color:#c0392b;font-size:14px;font-weight:600;min-height:20px;margin:12px 0 0}
+  .tf-chk{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1.5px solid #e2d7c3;border-radius:4px;padding:14px;margin-bottom:10px;font-size:14px;color:var(--ink);cursor:pointer}
+  .tf-chk input{width:20px;height:20px;accent-color:var(--accent);flex:0 0 20px;margin-top:1px}
+  .tf-foot{display:flex;align-items:center;gap:12px;justify-content:flex-end;padding:12px max(4vw,16px);font-size:13px;color:var(--muted);border-top:1px solid var(--line);background:#fff}
+  .tf-nav{width:40px;height:40px;border:1px solid var(--line);background:#fff;border-radius:4px;cursor:pointer;font-size:18px;color:var(--navy);order:2}
+  .tf-res{text-align:left}
+  .spin{width:44px;height:44px;border:3px solid #ece5d8;border-top-color:var(--accent);border-radius:50%;animation:sp 0.9s linear infinite;margin-bottom:20px}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  .tf-checks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+  .tf-checks li{display:flex;gap:10px;align-items:center;color:var(--muted);font-weight:600}
+  .tf-checks li::before{content:"";width:20px;height:20px;border-radius:50%;border:2px solid #d9ccb4;flex:0 0 20px}
+  .tf-checks li.ok{color:var(--navy)}
+  .tf-checks li.ok::before{content:"\2713";border-color:var(--accent);background:var(--accent);color:#fff;font-size:12px;display:grid;place-items:center}
+  .badge{width:60px;height:60px;border-radius:50%;background:var(--accent);color:#fff;font-size:30px;display:grid;place-items:center;margin-bottom:18px}
+  .tf-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#e2d7c3;border:1px solid #e2d7c3;border-radius:4px;margin:6px 0 26px;overflow:hidden}
+  .tf-sum div{background:#fff;padding:14px}
+  .tf-sum span{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
+  .tf-sum b{color:var(--navy);font-size:14px}
+  .tf-res h3{font-size:19px;margin-bottom:10px}
+  .tf-next{padding-left:20px;margin:0 0 26px;display:grid;gap:10px;color:var(--ink)}
+  .tf-res .btn{width:auto;padding:14px 30px}
+  .btn.ghost{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+  @media (max-width:600px){
+    .tf-grid,.tf-sum{grid-template-columns:1fr}
+    .tf-demo{display:none}
+    .tf-ok small{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="urgency">Filing deadlines apply to these claims and vary by state. <a href="#check">Check if your family qualifies</a> - it takes about 2 minutes.</div>
+
+<header>
+  <div class="wrap">
+    <span class="logo" aria-label="Claim Anchor">
+      <img src="/claim-anchor-icon.svg" alt="" width="30" height="30">
+      <span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-family:'Libre Baskerville',serif">Claim Anchor</span><small style="font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-top:3px">Mass Tort Case Review</small></span>
+    </span>
+    <div class="head-right">
+      <span class="head-tag">Free, confidential case review. Available 24/7.</span>
+      <a class="call" href="tel:18002524669">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        <span class="txt">1-800-CLAIM-NOW</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Social Media Injury Litigation</div>
+      <h1>Did social media harm your child's <em>mental health?</em></h1>
+      <p class="sub">Families across the country are taking legal action against the companies behind Instagram, TikTok, Snapchat and YouTube. Answer a few questions to see if your family may be eligible for compensation. It takes about 2 minutes.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>No cost to check. No fee unless your case wins.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Confidential. A real person reviews every submission.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Parents can file on behalf of a minor child.</li>
+      </ul>
+      <p class="plat-label">Platforms named in current lawsuits</p>
+      <div class="platforms"><span>Instagram</span><span>Facebook</span><span>TikTok</span><span>Snapchat</span><span>YouTube</span></div>
+    </div>
+
+    <div class="card" id="check">
+      <span class="demo-flag">Demo form</span>
+      <div class="card-top"><span>Free case review</span><span>About 2 minutes</span></div>
+      <div class="bar"><i style="width:4%"></i></div>
+      <h3 class="card-q">Who are you submitting this claim for?</h3>
+      <p class="hint">Parents and guardians file for children 17 or younger. Young adults 18 to 25 file for themselves.</p>
+      <div class="opts" id="heroOpts">
+        <button type="button" class="opt" data-who="self"><span class="key">A</span>Myself (I'm 18 to 25)</button>
+        <button type="button" class="opt" data-who="minor"><span class="key">B</span>My child (17 or younger)</button>
+        <button type="button" class="opt" data-who="deceased"><span class="key">C</span>A loved one who has passed away</button>
+      </div>
+      <div class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Your information is encrypted and kept confidential</div>
+      <div class="card-call">Prefer to talk? <a href="tel:18002524669">Call 1-800-CLAIM-NOW</a></div>
+    </div>
+  </div>
+</div>
+
+<div class="trust">
+  <div class="wrap">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/></svg>100% confidential</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Takes 2 minutes</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>No win, no fee</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>256-bit secure</div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>Reviewed by licensed attorneys</div>
+  </div>
+</div>
+
+<section class="case">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Why families are filing</p>
+      <h2>These platforms were designed to be addictive. Children paid the price.</h2>
+      <p>Lawsuits allege that social media companies designed their platforms to keep young users scrolling, with infinite feeds, autoplay, streaks and push notifications, while knowing the risks to teen mental health.</p>
+      <p>Thousands of these cases have been brought together in federal court. Families are seeking compensation for treatment costs, lost time, and the harm their children have been through.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="n">MDL</div><div><b>Consolidated federal litigation</b><span>Cases against Meta, TikTok, Snap and Google (YouTube) are coordinated in one federal court.</span></div></div>
+      <div class="fact"><div class="n">1,000s</div><div><b>Families have already filed</b><span>Parents, school districts and state attorneys general have brought claims.</span></div></div>
+      <div class="fact"><div class="n">$0</div><div><b>Upfront to you</b><span>Attorneys work on contingency. You pay nothing unless there's a recovery.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="harms">
+  <div class="wrap">
+    <div class="center">
+      <p class="kicker">Who may qualify</p>
+      <h2>Harms linked to social media use in current claims</h2>
+      <p>If social media use as a child or teen led to any of these, your family may be eligible. No medical records are needed to start.</p>
+    </div>
+    <div class="grid">
+      <div class="tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></div><h3>Depression</h3><p>Persistent sadness, withdrawal or loss of interest, diagnosed and treated.</p></div>
+      <div class="tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><h3>Severe anxiety</h3><p>Anxiety disorders, panic attacks or social anxiety requiring care.</p></div>
+      <div class="tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></div><h3>Eating disorders</h3><p>Anorexia, bulimia, binge eating or other disordered eating.</p></div>
+      <div class="tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg></div><h3>Self-harm</h3><p>Cutting or other self-injury that led to medical or mental health treatment.</p></div>
+      <div class="tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 9h.01M15 9h.01M8 16s1.5-2 4-2 4 2 4 2"/></svg></div><h3>Suicidal thoughts or attempts</h3><p>Suicidal ideation, attempts, or hospitalization.</p></div>
+      <div class="tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><h3>Body dysmorphia</h3><p>A distorted, distressing focus on appearance that needed care.</p></div>
+    </div>
+    <div class="qual">
+      <div>
+        <h3>You may qualify if:</h3>
+        <ul>
+          <li>They used Instagram, Facebook, TikTok, Snapchat or YouTube between ages 5 and 17</li>
+          <li>They're 25 or younger today</li>
+          <li>They averaged about 3 or more hours a day on these apps</li>
+          <li>They were treated for a related condition, or will be</li>
+          <li>No other law firm is representing you for this claim</li>
+        </ul>
+      </div>
+      <a class="btn" href="#check">Check eligibility free &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="center">
+      <p class="kicker">How it works</p>
+      <h2>A straightforward process, handled with care.</h2>
+    </div>
+    <div class="steps">
+      <div class="stepc"><h3>Answer a few questions</h3><p>Tell us about the social media use and what they've been through. About 2 minutes.</p></div>
+      <div class="stepc"><h3>We review your answers</h3><p>A case specialist looks over your details and checks them against current filing criteria.</p></div>
+      <div class="stepc"><h3>Talk to an attorney, free</h3><p>If you may qualify, we connect you with an experienced mass tort firm. No cost, no obligation.</p></div>
+    </div>
+    <div class="cta-mid">
+      <a class="btn" href="#check">See if my family qualifies &rarr;</a>
+      <small>Free. Confidential. No obligation.</small>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <div class="center">
+      <p class="kicker">Questions</p>
+      <h2>What parents usually ask</h2>
+    </div>
+    <div class="faq-list">
+      <details><summary>Does it cost anything to file?</summary><p>No. Attorneys handling these cases work on contingency, which means they're only paid if your case results in a recovery. Checking eligibility is always free.</p></details>
+      <details><summary>My child is still a minor. Can we still file?</summary><p>Yes. A parent or legal guardian files on behalf of a child 17 or younger. Young adults 18 to 25 whose use began as a child file for themselves. Families who lost a loved one can file through the estate.</p></details>
+      <details><summary>Do we need a formal diagnosis?</summary><p>Treatment matters most, such as therapy, counseling or prescription medication. If the harm started recently and treatment hasn't begun yet, a plan to seek it can be enough. Not sure? Start the review anyway and a specialist will walk through it with you.</p></details>
+      <details><summary>Will my child have to testify or go to court?</summary><p>Most mass tort cases resolve without individual plaintiffs going to trial. Your attorney will explain what's involved for your specific case.</p></details>
+      <details><summary>Is there a deadline?</summary><p>Yes. Every state sets a statute of limitations, and some deadlines may already be running. That's why it's worth checking now rather than later.</p></details>
+      <details><summary>Is my information kept private?</summary><p>Yes. Your answers are encrypted and only shared with the attorneys reviewing your claim. We never sell your information.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Your family deserves answers.</h2>
+    <p>It takes about 2 minutes to find out if you may be eligible. Free, confidential, and no obligation.</p>
+    <a class="btn" href="#check">Check if I qualify &rarr;</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Do Not Sell My Info</a></div>
+    <p><b>Attorney advertising.</b> Claim Anchor is not a law firm and does not provide legal advice. Submitting information does not create an attorney-client relationship. Claim Anchor connects people with independent law firms that may review their claim. Prior results do not guarantee a similar outcome. Not available in all states.</p>
+    <p>Instagram, Facebook, TikTok, Snapchat and YouTube are trademarks of their respective owners. Claim Anchor is not affiliated with or endorsed by these companies.</p>
+    <p>&copy; 2026 Clifford Press LLC DBA Claim Anchor. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="btn" href="#check">Check if I qualify</a>
+  <a class="call" href="tel:18002524669" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></a>
+</div>
+
+<div class="tf" id="tf" aria-hidden="true" role="dialog" aria-label="Case review">
+  <div class="tf-top">
+    <span class="logo"><img src="/claim-anchor-icon.svg" alt="" width="30" height="30"><span style="font-family:'Libre Baskerville',serif">Claim Anchor</span></span>
+    <span class="tf-demo">Demo: nothing is submitted</span>
+    <button type="button" class="tf-x" id="tfClose" aria-label="Close">&times;</button>
+  </div>
+  <div class="tf-bar"><i id="tfBar"></i></div>
+  <div class="tf-body"><div class="tf-q" id="tfQ"></div></div>
+  <div class="tf-foot">
+    <button type="button" class="tf-nav" id="tfBack" aria-label="Previous question">&uarr;</button>
+    <span id="tfCount"></span>
+  </div>
+</div>
+
+<script>
+{
+  // Demo intake. Mirrors a mass tort qualification flow: one question per
+  // screen, branching by who is filing, soft disqualifiers that still collect
+  // contact details, and a qualified / not qualified result. Nothing is sent.
+  const APPS = ['Instagram', 'Facebook', 'TikTok', 'Snapchat', 'YouTube'];
+  const STATES = 'Alabama,Alaska,Arizona,Arkansas,California,Colorado,Connecticut,Delaware,District of Columbia,Florida,Georgia,Hawaii,Idaho,Illinois,Indiana,Iowa,Kansas,Kentucky,Louisiana,Maine,Maryland,Massachusetts,Michigan,Minnesota,Mississippi,Missouri,Montana,Nebraska,Nevada,New Hampshire,New Jersey,New Mexico,New York,North Carolina,North Dakota,Ohio,Oklahoma,Oregon,Pennsylvania,Rhode Island,South Carolina,South Dakota,Tennessee,Texas,Utah,Vermont,Virginia,Washington,West Virginia,Wisconsin,Wyoming'.split(',');
+  const TREAT_NONE = 'No treatment yet';
+
+  const A = {};             // answers by question id
+  let dq = false;           // soft disqualified: keep going, collect contact, soft result
+  const hist = [];          // visited question ids, for Back
+  let cur = null;
+
+  const who = () => A.who;
+  const them = () => who() === 'self' ? 'you' : who() === 'minor' ? 'your child' : 'your loved one';
+  const their = () => who() === 'self' ? 'your' : who() === 'minor' ? "your child's" : "your loved one's";
+  const self = () => who() === 'self';
+  const treated = () => (A.treat || []).some(t => t !== TREAT_NONE);
+
+  const Q = [
+    { id: 'who', type: 'choice', title: () => 'Who are you submitting this claim for?',
+      opts: [['self', "Myself (I'm 18 to 25)"], ['minor', 'My child (17 or younger)'], ['deceased', 'A loved one who has passed away']] },
+    { id: 'guardian', when: () => who() === 'minor', type: 'yesno', title: () => "Are you this child's parent or legal guardian?",
+      desc: 'Fill this out for one child. If more than one of your children was affected, start a new review for each.', dq: v => v === 'no' },
+    { id: 'dod', when: () => who() === 'deceased', type: 'date', title: () => 'What was the date of their passing?' },
+    { id: 'dstate', when: () => who() === 'deceased', type: 'select', opts: STATES, title: () => 'In which state did they pass away?' },
+    { id: 'estate', when: () => who() === 'deceased', type: 'yesno', title: () => 'Are you the estate representative or next of kin?',
+      desc: 'For example the executor, administrator, or closest family member.', dq: v => v === 'no' },
+    { id: 'age', type: 'choice', title: () => who() === 'deceased' ? 'How old were they when they passed?' : self() ? 'How old are you today?' : `How old is ${them()} today?`,
+      opts: [['young', '25 or younger'], ['old', '26 or older']], dq: v => v === 'old' },
+    { id: 'apps', type: 'multi', exclusive: 'None of these', title: () => `Which of these apps did ${them()} use?`,
+      desc: 'Select all that apply.', opts: [...APPS, 'None of these'], dq: v => v.includes('None of these') },
+    { id: 'minorUse', type: 'yesno', title: () => `Did ${them()} use these apps at any point between the ages of 5 and 17?`, dq: v => v === 'no' },
+    { id: 'hours', type: 'choice', title: () => `On average, how much time per day did ${them()} spend on these apps?`,
+      opts: [['3plus', '3 or more hours a day'], ['under3', 'Less than 3 hours a day']], dq: v => v === 'under3' },
+    { id: 'perApp', type: 'hours', when: () => !dq && (A.apps || []).some(a => APPS.includes(a)),
+      title: () => 'Roughly how many hours a day on each one?', desc: 'Your best estimate is fine.' },
+    { id: 'injuries', type: 'multi', exclusive: 'None of these', title: () => `${self() ? 'Have' : 'Has'} ${them()} experienced any of the following?`,
+      desc: 'Select all that apply.',
+      opts: ['Depression', 'Severe anxiety', 'Eating disorder', 'Body dysmorphia', 'Physical self-harm', 'Suicidal thoughts', 'Suicide attempt', 'Death by suicide', 'None of these'],
+      dq: v => v.includes('None of these') },
+    { id: 'injDate', type: 'month', title: () => 'When did these problems start?', desc: 'Month and year. A best guess is fine.' },
+    { id: 'treat', type: 'multi', exclusive: TREAT_NONE, title: () => `${self() ? 'Have' : 'Has'} ${them()} received any of these for it?`, desc: 'Select all that apply.',
+      opts: ['Counseling', 'Therapy', 'Doctor visits', 'Prescription medication (anxiety, sleep or depression)', 'Hospitalization', 'In-person treatment program', 'Online treatment program', TREAT_NONE] },
+    { id: 'where', type: 'fields', when: treated, title: () => 'Where was the treatment?',
+      desc: "The firm uses this to request the medical records that support the claim. If you're not sure, describe it as best you can, like \"the counselor at Lincoln High\".",
+      fields: [['facility', 'Clinic, hospital or practice name', 1], ['provider', 'Doctor, therapist or counselor (if known)'], ['city', 'City', 1], ['state', 'State', 1, STATES]] },
+    { id: 'diagDate', type: 'month', when: treated, title: () => self() ? 'When were you first diagnosed or treated?' : 'When were they first diagnosed or treated?', desc: 'Month and year. A best guess is fine.' },
+    { id: 'willing', type: 'yesno', when: () => !treated(), title: () => `Would ${them()} be willing to see a professional for treatment?`, dq: v => v === 'no' },
+    { id: 'rep', type: 'yesno', title: () => 'Is another law firm already representing you for this claim?', dq: v => v === 'yes' },
+    { id: 'ssn', type: 'yesno', title: () => `${self() ? 'Do' : 'Does'} ${them()} have a valid U.S. Social Security number?`, desc: "We don't need the number, just a yes or no.", dq: v => v === 'no' },
+    { id: 'extra', type: 'text', optional: true, title: () => 'Anything else that would help us review the case?', desc: 'Optional. If they saw more than one provider, list the others here.' },
+    { id: 'dob', type: 'date', when: () => !dq, title: () => `What is ${their()} date of birth?` },
+    { id: 'contact', type: 'fields', title: () => who() === 'self' ? "Great. Who should we contact?" : 'Your contact details',
+      desc: () => who() === 'self' ? '' : 'You, the person filling this out.',
+      fields: [['first', 'First name', 1], ['last', 'Last name', 1], ['phone', 'Phone number', 1, 'tel'], ['email', 'Email', 1, 'email']] },
+    { id: 'address', type: 'fields', when: () => !dq, title: () => 'What is your mailing address?', desc: 'Case paperwork is mailed here.',
+      fields: [['street', 'Street address', 1], ['unit', 'Apt, suite or unit'], ['city', 'City', 1], ['state', 'State', 1, STATES], ['zip', 'ZIP code', 1, 'zip']] },
+    { id: 'ipName', type: 'fields', when: () => !dq && who() !== 'self', title: () => `What is ${their()} full name?`,
+      desc: 'Include Jr., Sr. or another suffix if it is part of their name.', fields: [['first', 'First name', 1], ['last', 'Last name', 1]] },
+    { id: 'consent', type: 'consent', title: () => 'Last step: how can we follow up?' },
+  ];
+
+  const tf = document.getElementById('tf'), qEl = document.getElementById('tfQ');
+  const bar = document.getElementById('tfBar'), count = document.getElementById('tfCount'), back = document.getElementById('tfBack');
+  const byId = id => Q.find(q => q.id === id);
+  const live = q => !q.when || q.when();
+  const esc = v => String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const txt = f => typeof f === 'function' ? f() : (f || '');
+
+  function nextAfter(id) {
+    let i = Q.findIndex(q => q.id === id) + 1;
+    // Once disqualified, skip straight to contact details, as a real intake would.
+    if (dq && i <= Q.findIndex(q => q.id === 'contact')) i = Q.findIndex(q => q.id === 'contact');
+    for (; i < Q.length; i++) if (live(Q[i])) return Q[i].id;
+    return null;
+  }
+
+  function open(firstAnswer) {
+    tf.classList.add('on'); tf.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    if (firstAnswer) { A.who = firstAnswer; hist.length = 0; hist.push('who'); dq = false; go(nextAfter('who')); }
+    else go('who');
+  }
+  function close() { tf.classList.remove('on'); tf.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; }
+
+  function progress() {
+    const visible = Q.filter(live), i = visible.findIndex(q => q.id === cur);
+    const pct = cur === '__done' ? 100 : Math.max(4, Math.round(((i < 0 ? visible.length : i) / visible.length) * 100));
+    bar.style.width = pct + '%';
+    count.textContent = cur === '__done' ? '' : pct + '% complete';
+    back.style.visibility = hist.length ? 'visible' : 'hidden';
+  }
+
+  function letter(i) { return String.fromCharCode(65 + i); }
+
+  function render(q) {
+    const t = q.type, a = A[q.id];
+    let h = `<p class="tf-n">Question ${hist.length + 1} &rarr;</p><h2>${esc(q.title())}</h2>`;
+    const d = txt(q.desc); if (d) h += `<p class="tf-d">${esc(d)}</p>`;
+    if (t === 'choice' || t === 'yesno') {
+      const opts = t === 'yesno' ? [['yes', 'Yes'], ['no', 'No']] : q.opts;
+      h += `<div class="tf-opts${t === 'yesno' ? ' row' : ''}">` + opts.map(([v, l], i) =>
+        `<button type="button" class="tf-opt${a === v ? ' sel' : ''}" data-v="${esc(v)}"><span class="key">${letter(i)}</span>${esc(l)}</button>`).join('') + '</div>';
+    } else if (t === 'multi') {
+      const sel = a || [];
+      h += '<div class="tf-opts">' + q.opts.map((l, i) =>
+        `<button type="button" class="tf-opt${sel.includes(l) ? ' sel' : ''}" data-m="${esc(l)}"><span class="key">${letter(i)}</span>${esc(l)}</button>`).join('') + '</div>';
+      h += ok('Continue');
+    } else if (t === 'date' || t === 'month') {
+      h += `<input class="tf-in" type="${t}" id="tfIn" value="${esc(a || '')}" max="${new Date().toLocaleDateString('en-CA')}">` + ok();
+    } else if (t === 'select') {
+      h += `<select class="tf-in" id="tfIn"><option value="">Select a state</option>${q.opts.map(o => `<option${a === o ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select>` + ok();
+    } else if (t === 'text') {
+      h += `<textarea class="tf-in" id="tfIn" rows="4" placeholder="Type your answer here">${esc(a || '')}</textarea>` + ok(a ? 'OK' : 'Skip');
+    } else if (t === 'hours') {
+      const apps = A.apps.filter(x => APPS.includes(x)), v = a || {};
+      h += '<div class="tf-grid">' + apps.map(x => `<label class="tf-f"><span>${esc(x)}</span><div class="hrs"><input class="tf-in" inputmode="decimal" type="number" min="0" max="24" step="0.5" data-k="${esc(x)}" value="${esc(v[x] ?? '')}"><em>hrs / day</em></div></label>`).join('') + '</div>' + ok();
+    } else if (t === 'fields') {
+      const v = a || {};
+      h += '<div class="tf-grid">' + q.fields.map(([k, l, req, kind]) => {
+        const val = esc(v[k] || '');
+        const ctl = Array.isArray(kind)
+          ? `<select class="tf-in" data-k="${k}"><option value="">Select</option>${kind.map(o => `<option${v[k] === o ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select>`
+          : `<input class="tf-in" data-k="${k}" value="${val}" type="${kind === 'email' ? 'email' : kind === 'tel' ? 'tel' : 'text'}"${kind === 'zip' ? ' inputmode="numeric" maxlength="10"' : ''} autocomplete="${{ first: 'given-name', last: 'family-name', phone: 'tel', email: 'email', street: 'address-line1', zip: 'postal-code' }[k] || 'off'}">`;
+        return `<label class="tf-f${k === 'street' || k === 'facility' ? ' wide' : ''}"><span>${esc(l)}${req ? ' <b>*</b>' : ''}</span>${ctl}</label>`;
+      }).join('') + '</div>' + ok();
+    } else if (t === 'consent') {
+      const v = a || {};
+      h += `<label class="tf-chk"><input type="checkbox" data-k="sms"${v.sms ? ' checked' : ''}><span>I agree that Claim Anchor, on behalf of a partner law firm, may text me about my potential claim, including by automated means. Reply STOP to opt out at any time. Message and data rates may apply.</span></label>
+        <label class="tf-chk"><input type="checkbox" data-k="call"${v.call ? ' checked' : ''}><span>I agree that Claim Anchor, on behalf of a partner law firm, may call me about my potential claim, including by automated means.</span></label>
+        <p class="tf-d small">Consent is not a condition of any service. See our Privacy Policy and Terms.</p>` + ok('Submit my case review');
+    }
+    h += '<p class="tf-err" id="tfErr" role="alert"></p>';
+    qEl.innerHTML = h;
+    qEl.classList.remove('in'); void qEl.offsetWidth; qEl.classList.add('in');
+    const first = qEl.querySelector('input:not([type=checkbox]),select,textarea');
+    if (first && matchMedia('(min-width:700px)').matches) first.focus();
+  }
+
+  function ok(label) { return `<div class="tf-ok"><button type="button" class="btn" data-ok>${label || 'OK'} &check;</button><small>press <b>Enter &crarr;</b></small></div>`; }
+
+  function go(id) {
+    cur = id;
+    if (!id) return finish();
+    render(byId(id)); progress();
+  }
+
+  function err(m) { document.getElementById('tfErr').textContent = m; }
+
+  function commit() {
+    const q = byId(cur), t = q.type;
+    let v;
+    if (t === 'multi') { v = A[q.id] || []; if (!v.length) return err('Please choose at least one.'); }
+    else if (t === 'date' || t === 'month' || t === 'select') { v = document.getElementById('tfIn').value; if (!v) return err('Please fill this in.'); }
+    else if (t === 'text') v = document.getElementById('tfIn').value.trim();
+    else if (t === 'hours' || t === 'fields') {
+      v = {}; let miss = false;
+      qEl.querySelectorAll('[data-k]').forEach(el => {
+        v[el.dataset.k] = el.value.trim();
+        const f = q.fields && q.fields.find(x => x[0] === el.dataset.k);
+        if ((t === 'hours' || (f && f[2])) && !el.value.trim()) { miss = true; el.classList.add('bad'); } else el.classList.remove('bad');
+      });
+      if (miss) return err('Please fill in the highlighted fields.');
+      if (v.email && !/^\S+@\S+\.\S+$/.test(v.email)) return err('That email doesn’t look right.');
+      if (v.phone && v.phone.replace(/\D/g, '').length < 10) return err('Please enter a 10-digit phone number.');
+    } else if (t === 'consent') {
+      v = {}; qEl.querySelectorAll('[data-k]').forEach(el => v[el.dataset.k] = el.checked);
+    }
+    advance(q, v);
+  }
+
+  function advance(q, v) {
+    A[q.id] = v;
+    if (q.dq && q.dq(v)) dq = true;
+    hist.push(q.id);
+    go(nextAfter(q.id));
+  }
+
+  function prev() {
+    if (!hist.length) return;
+    const id = hist.pop();
+    // Recompute the soft disqualifier from what is left in the path.
+    dq = hist.some(h => { const q = byId(h); return q.dq && q.dq(A[h]); });
+    go(id);
+  }
+
+  function finish() {
+    cur = '__done'; progress();
+    const name = (A.contact && A.contact.first) || '';
+    if (dq) {
+      qEl.innerHTML = `<div class="tf-res"><h2>Thank you${name ? ', ' + esc(name) : ''}.</h2>
+        <p class="tf-d">Based on your answers, this case may not meet the criteria our partner firms are accepting right now. Criteria change as the litigation moves, so we'll keep your details on file and reach out if that changes.</p>
+        <p class="tf-d">If you think something was entered wrong, call <b>1-800-CLAIM-NOW</b> and we'll go over it with you.</p>
+        <button type="button" class="btn ghost" data-close>Back to the page</button></div>`;
+      return;
+    }
+    const checks = ['Age and timeline', 'Platform use', 'Qualifying injury', treated() ? 'Treatment history' : 'Treatment plan', 'Filing status'];
+    qEl.innerHTML = `<div class="tf-res"><div class="spin" aria-hidden="true"></div><h2>Reviewing your answers&hellip;</h2>
+      <ul class="tf-checks">${checks.map(c => `<li>${esc(c)}</li>`).join('')}</ul></div>`;
+    const lis = qEl.querySelectorAll('.tf-checks li');
+    lis.forEach((li, i) => setTimeout(() => li.classList.add('ok'), 450 * (i + 1)));
+    setTimeout(() => {
+      const apps = (A.apps || []).filter(a => APPS.includes(a)).join(', ');
+      const inj = (A.injuries || []).filter(x => x !== 'None of these').join(', ');
+      qEl.innerHTML = `<div class="tf-res"><div class="badge">&check;</div>
+        <h2>Good news${name ? ', ' + esc(name) : ''}. ${who() === 'self' ? 'Your' : 'This'} case may qualify.</h2>
+        <p class="tf-d">Your answers match the criteria our partner firms are reviewing for social media injury claims.</p>
+        <div class="tf-sum"><div><span>Platforms</span><b>${esc(apps)}</b></div><div><span>Reported harm</span><b>${esc(inj)}</b></div><div><span>Case review</span><b>No cost, no obligation</b></div></div>
+        <h3>What happens next</h3>
+        <ol class="tf-next"><li><b>A case specialist calls you</b> from 1-800-CLAIM-NOW to confirm a few details. Keep your phone nearby.</li>
+        <li><b>You get the paperwork</b> by email or text to review and sign${who() === 'minor' ? ' on behalf of your child' : ''}.</li>
+        <li><b>An attorney reviews the case</b> and requests the medical records. You pay nothing unless there's a recovery.</li></ol>
+        <button type="button" class="btn" data-close>Done</button></div>`;
+    }, 450 * (checks.length + 1) + 300);
+  }
+
+  qEl.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const q = byId(cur);
+    if (b.hasAttribute('data-close')) return close();
+    if (b.hasAttribute('data-ok')) return commit();
+    if (b.dataset.v != null) {
+      qEl.querySelectorAll('.tf-opt').forEach(o => o.classList.toggle('sel', o === b));
+      setTimeout(() => advance(q, b.dataset.v), 220);
+    } else if (b.dataset.m != null) {
+      const m = b.dataset.m; let sel = A[q.id] ? A[q.id].slice() : [];
+      if (sel.includes(m)) sel = sel.filter(x => x !== m);
+      else sel = m === q.exclusive ? [m] : sel.filter(x => x !== q.exclusive).concat(m);
+      A[q.id] = sel;
+      qEl.querySelectorAll('.tf-opt').forEach(o => o.classList.toggle('sel', sel.includes(o.dataset.m)));
+      err('');
+    }
+  });
+
+  document.addEventListener('keydown', e => {
+    if (!tf.classList.contains('on')) return;
+    if (e.key === 'Escape') return close();
+    if (cur === '__done') return;
+    const inField = /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName);
+    if (e.key === 'Enter' && !(document.activeElement.tagName === 'TEXTAREA' && !e.metaKey && !e.ctrlKey)) {
+      const okBtn = qEl.querySelector('[data-ok]'); if (okBtn) { e.preventDefault(); commit(); } return;
+    }
+    if (!inField && /^[a-z]$/i.test(e.key)) {
+      const opt = qEl.querySelectorAll('.tf-opt')[e.key.toUpperCase().charCodeAt(0) - 65];
+      if (opt) opt.click();
+    }
+  });
+
+  back.addEventListener('click', prev);
+  document.getElementById('tfClose').addEventListener('click', close);
+  document.getElementById('heroOpts').addEventListener('click', e => {
+    const b = e.target.closest('[data-who]'); if (!b) return;
+    b.classList.add('sel'); setTimeout(() => { b.classList.remove('sel'); open(b.dataset.who); }, 200);
+  });
+}
+</script>
+</body>
+</html>
